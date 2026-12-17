@@ -21,9 +21,3 @@ WordPress/
 | **WordPress (`wp-admin`)** | `http://localhost/wp-admin/` (porta `80`) | `Rui` | `OnqYTi90b**griPHL5` | — |
 | **PhpMyAdmin** | `http://localhost:8081/` (porta `8081`) | `wp_user` | `wp_password` | `antonio2` |
 
-
-| Serviço | URL / Porta | Utilizador | Password |
-| :--- | :--- | :--- | :--- |
-| **WordPress (Site)** | `http://localhost` (porta `80`) | — | — |
-| **WordPress (`wp-admin`)** | `http://localhost/wp-admin/` (porta `80`) | `<USER_WP_ADMIN>` | `<PASS_WP_ADMIN>` |
-| **PhpMyAdmin** | `http://localhost:8081/` (porta `8081`) | `root` | `<MYSQL_ROOT_PASSWORD>` |

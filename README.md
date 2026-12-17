@@ -15,7 +15,7 @@ WordPress/
 
 ## Acessos e Credenciais
 
-| Serviço | URL / Porta | Utilizador | Password | Root Password
+| Serviço | URL / Porta | Utilizador | Password | Root Password |
 | :--- | :--- | :--- | :--- |
 | **WordPress (Site)** | `http://localhost` (porta `80`) | — | — | — |
 | **WordPress (`wp-admin`)** | `http://localhost/wp-admin/` (porta `80`) | `Rui` | `OnqYTi90b**griPHL5` | — |
